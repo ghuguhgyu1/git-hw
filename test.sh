@@ -1,2 +1,2 @@
 #!/usr/bin/env bash
-echo "feature: initial"
+echo "feature: development"
