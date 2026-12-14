@@ -21,12 +21,12 @@ cache/
 
 Затем файл закоммичен и отправлен в `main`.
 
-- Коммит с правилами исключения: [История main](https://github.com/ghuguhgyu1/git-hw/commits/main).
+- Коммит с правилами исключения: [История main](https://github.com/ghuguhgyu1/git-hw/commit/72a9e264a182c80df47ef7a00e10b2b4871bce08).
 
 ## Задание 3. Ветки и слияние
 
 Создана ветка `dev`. В ней файл `test.sh` прошёл несколько изменений, сохранённых отдельными коммитами; ветка осталась в репозитории. Пока шла работа над функцией, в `main` добавлен отдельный `main.sh`. Затем изменения `dev` объединены с основной веткой merge-коммитом.
 
 - Граф веток и коммитов: [Network graph](https://github.com/ghuguhgyu1/git-hw/network).
-- История основной ветки: [Commits](https://github.com/ghuguhgyu1/git-hw/commits/main).
+- История основной ветки: [Commits](https://github.com/ghuguhgyu1/git-hw/commit/c5a0e4ee3b1efd812222d5834852b5701d8ccd89).
 
