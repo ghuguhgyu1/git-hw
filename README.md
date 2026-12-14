@@ -8,7 +8,7 @@
 
 После `git add README.md` изменения находятся в индексе: `git diff` пустой, а `git diff --staged` показывает подготовленную версию файла. Изменения сохранены коммитом и отправлены в `main`.
 
-- Коммит с оформлением решения: [First commit](https://github.com/ghuguhgyu1/git-hw/commits/main).
+- Коммит с оформлением решения: [First commit](https://github.com/ghuguhgyu1/git-hw/commit/991c1eb862d4000431caed7fddee2972d52cf085).
 
 ## Задание 2. Игнорирование файлов
 
